@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Nhân sự" />
+
+    <item
+        android:id="@+id/nav_attendance"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Chấm công" />
+
+    <item
+        android:id="@+id/nav_salary"
+        android:icon="@android:drawable/ic_menu_rotate"
+        android:title="Lương" />
+
+    <item
+        android:id="@+id/nav_statistic"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Thống kê" />
+
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Tài khoản" />
+</menu>
